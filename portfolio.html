@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+
+    }
+
+    header {
+      background: blue;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header a {
+      color: white;
+      text-decoration: white;
+
+    }
+
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .section div img {
+      float: right;
+      border-radius: 40px;
+      display: inline;
+      position: relative;
+      top: 1px;
+    }
+
+    .section h2 {
+      color: #074de3;
+    }
+
+    #about div::after {
+      content: "";
+      clear: both;
+      display: table;
+    }
+
+    #about div {
+      border: 3px solid black;
+      padding: 20px;
+      border-radius: 25px;
+    }
+
+
+    #about {
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      border-radius: 20px;
+      margin-bottom: 40px;
+      margin-top: 40px;
+    }
+
+    #about div img {
+      border: 25px solid #074de3;
+      border-radius: 120px;
+      border: (to right, #281e72, #2a5298);
+      box-shadow: 20px 20px 20px #444444;
+    }
+
+    #skills {
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      border-radius: 35px;
+      box-shadow: 0px 10px 20px;
+      gap: 40px;
+    }
+
+
+    #certifications {
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      border-radius: 35px;
+      box-shadow: 0px 10px 20px;
+      gap: 100px;
+      margin-top: 100px;
+    }
+
+    #Internship {
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      border-radius: 35px;
+      box-shadow: 0px 10px 20px;
+      gap: 100px;
+      margin-top: 100px;
+    }
+
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      box-shadow: 0px 10px 20px;
+      border-radius: 120px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    #contact a {
+      color: #074de3;
+      text-decoration: none;
+    }
+
+    #contact i {
+      color: #074de3;
+    }
+
+    .contacts {
+      color: #074de3;
+    }
+
+    #contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: blue;
+      color: white;
+      margin-top: 30px;
+    }
+
+    footer {
+      background: blue;
+
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>SWEETY M</h1>
+    <p>Student | Web Developer | Designer | Programmer</p>
+    <span><i class="fa-brands fa-linkedin"></i><a href="www.linkedin.com/in/sweety-m-03212a328">linkedin</a></span> |
+    <span><i class="fa-brands fa-github"></i><a href="https://github.com/sweetytweety2406-wq">github</a> </span>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#Internship">Internship</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="section">
+    <div>
+      <h2>About Me</h2>
+      <img src="sweety.jpeg" height="200" width="200">
+      <p>Iam a dedicated student and aspiring Developer who enjoys solving problems and learning new things .I believe
+        in continuous improvement and enjoy working on projects that challenges me and help me grow.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>C / Java / Python</li>
+    </ul>
+  </section>
+  <section id="certifications" class="section">
+    <h2>Certifications</h2>
+    <ul>
+      <li>Infosys springboard - HTML5,Networking & Web Technology,CSS3,JavaScript,Frontend Developer
+        Certification,Modern HTML/CSS/JS,Java
+        Fundamentals
+
+      </li>
+    </ul>
+    <ul>
+      <li>NPTEL - Database Management System
+        Introduction to C</li>
+
+    </ul>
+  </section>
+  <section id="Internship" class="section">
+    <h2>Internship</h2>
+    <p>I completed an internship at 8Queens, during which I learned and worked with HTML and CSS to build responsive web
+      pages.</p>
+  </section>
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project 1</h3>
+        <p></p>
+      </div>
+      <div class="card">
+        <h3>Project 2</h3>
+        <p></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <div clss="contacts"> <span><i class="fa-solid fa-envelope"></i><a href="mailto:sweetytweety@gmail.com">send
+          email</a> | </span> <span><i class="fa-brands fa-linkedin"></i><a
+          href="www.linkedin.com/in/sweety-m-03212a328">linkedin</a></span> |
+      <span><i class="fa-brands fa-github"></i><a href="https://github.com/sweetytweety2406-wq">github</a> </span>
+    </div>
+
+  </section>
+  <footer>
+    <p>© 2025 Sweety. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
+
+</html>
