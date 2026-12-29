@@ -2,251 +2,573 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <title>Sweety M | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   <style>
-    body {
-      font-family: Arial, sans-serif;
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-light: #eff6ff;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --radius: 16px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 12px 28px rgba(37, 99, 235, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      background: #f8f9fa;
-
     }
 
-    header {
-      background: blue;
-      color: white;
-      padding: 20px;
-      text-align: center;
+    html {
+      scroll-behavior: smooth;
     }
 
-    header a {
-      color: white;
-      text-decoration: white;
-
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
     }
 
+    /* Navigation */
     nav {
-      background: #444;
-      padding: 10px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+    }
+
+    .nav-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-brand {
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--primary);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* Hero Header */
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #3b82f6 100%);
+      color: #ffffff;
+      padding: 80px 24px;
       text-align: center;
     }
 
-    nav a {
-      color: white;
-      margin: 0 15px;
-      text-decoration: none;
+    .hero-inner {
+      max-width: 720px;
+      margin: 0 auto;
     }
 
-    .section {
-      padding: 40px 20px;
-      max-width: 900px;
-      margin: auto;
+    header h1 {
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
     }
 
-    .section div img {
-      float: right;
-      border-radius: 40px;
-      display: inline;
-      position: relative;
-      top: 1px;
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: #dbeafe;
+      margin-bottom: 28px;
     }
 
-    .section h2 {
-      color: #074de3;
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
 
-    #about div::after {
-      content: "";
-      clear: both;
-      display: table;
-    }
-
-    #about div {
-      border: 3px solid black;
-      padding: 20px;
-      border-radius: 25px;
-    }
-
-
-    #about {
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-      border-radius: 20px;
-      margin-bottom: 40px;
-      margin-top: 40px;
-    }
-
-    #about div img {
-      border: 25px solid #074de3;
-      border-radius: 120px;
-      border: (to right, #281e72, #2a5298);
-      box-shadow: 20px 20px 20px #444444;
-    }
-
-    #skills {
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-      border-radius: 35px;
-      box-shadow: 0px 10px 20px;
-      gap: 40px;
-    }
-
-
-    #certifications {
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-      border-radius: 35px;
-      box-shadow: 0px 10px 20px;
-      gap: 100px;
-      margin-top: 100px;
-    }
-
-    #Internship {
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-      border-radius: 35px;
-      box-shadow: 0px 10px 20px;
-      gap: 100px;
-      margin-top: 100px;
-    }
-
-
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-      box-shadow: 0px 10px 20px;
-      border-radius: 120px;
-    }
-
-    .card {
-      background: white;
-      padding: 20px;
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
       border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-    }
-
-    #contact a {
-      color: #074de3;
+      font-size: 0.95rem;
+      font-weight: 600;
       text-decoration: none;
+      transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
     }
 
-    #contact i {
-      color: #074de3;
+    .btn:hover {
+      transform: translateY(-2px);
     }
 
-    .contacts {
-      color: #074de3;
+    .btn-white {
+      background: #ffffff;
+      color: var(--primary-dark);
     }
 
-    #contact a:hover {
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 84px;
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title i {
+      color: var(--primary);
+      font-size: 1.2rem;
+    }
+
+    /* About */
+    .about-grid {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      justify-content: space-between;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    .profile-avatar {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #dbeafe 0%, #eff6ff 100%);
+      border: 4px solid #bfdbfe;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4.5rem;
+      flex-shrink: 0;
+    }
+
+    /* Skills */
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-tag {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border: 1px solid #bfdbfe;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* Timeline / Experience & Certs */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .info-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .info-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .info-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .info-card .meta {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .info-card p,
+    .info-card ul {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+    }
+
+    .info-card ul {
+      padding-left: 18px;
+    }
+
+    .info-card li {
+      margin-bottom: 4px;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      border-color: #93c5fd;
+      box-shadow: var(--shadow-hover);
+    }
+
+    .project-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .project-card p {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin-bottom: 16px;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .project-tags span {
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .project-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-link:hover {
       text-decoration: underline;
     }
 
-    footer {
-      text-align: center;
-      padding: 15px;
-      background: blue;
-      color: white;
-      margin-top: 30px;
+    /* Contact */
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
     }
 
-    footer {
-      background: blue;
+    .contact-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+    }
 
+    .contact-pill i {
+      color: var(--primary);
+    }
+
+    .contact-pill:hover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      color: var(--primary-dark);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      background: #0f172a;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 700px) {
+      .nav-inner {
+        flex-direction: column;
+        height: auto;
+        padding: 12px 0;
+        gap: 10px;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .about-grid {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      section {
+        padding: 24px 20px;
+      }
     }
   </style>
 </head>
 
 <body>
-  <header>
-    <h1>SWEETY M</h1>
-    <p>Student | Web Developer | Designer | Programmer</p>
-    <span><i class="fa-brands fa-linkedin"></i><a href="www.linkedin.com/in/sweety-m-03212a328">linkedin</a></span> |
-    <span><i class="fa-brands fa-github"></i><a href="https://github.com/sweetytweety2406-wq">github</a> </span>
-  </header>
   <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#Internship">Internship</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">Sweety M</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#internship">Internships</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
   </nav>
 
-  <section id="about" class="section">
-    <div>
-      <h2>About Me</h2>
-      <img src="sweety.jpeg" height="200" width="200">
-      <p>Iam a dedicated student and aspiring Developer who enjoys solving problems and learning new things .I believe
-        in continuous improvement and enjoy working on projects that challenges me and help me grow.</p>
-    </div>
-  </section>
-
-  <section id="skills" class="section">
-    <h2>Skills</h2>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>C / Java / Python</li>
-    </ul>
-  </section>
-  <section id="certifications" class="section">
-    <h2>Certifications</h2>
-    <ul>
-      <li>Infosys springboard - HTML5,Networking & Web Technology,CSS3,JavaScript,Frontend Developer
-        Certification,Modern HTML/CSS/JS,Java
-        Fundamentals
-
-      </li>
-    </ul>
-    <ul>
-      <li>NPTEL - Database Management System
-        Introduction to C</li>
-
-    </ul>
-  </section>
-  <section id="Internship" class="section">
-    <h2>Internship</h2>
-    <p>I completed an internship at 8Queens, during which I learned and worked with HTML and CSS to build responsive web
-      pages.</p>
-  </section>
-  <section id="projects" class="section">
-    <h2>Projects</h2>
-    <div class="projects">
-      <div class="card">
-        <h3>Project 1</h3>
-        <p></p>
-      </div>
-      <div class="card">
-        <h3>Project 2</h3>
-        <p></p>
+  <header>
+    <div class="hero-inner">
+      <h1>SWEETY M</h1>
+      <p class="hero-subtitle">Student &bull; Web Developer &bull; Designer &bull; Programmer</p>
+      <div class="hero-actions">
+        <a href="https://www.linkedin.com/in/sweety-m-03212a328" target="_blank" rel="noopener noreferrer" class="btn btn-white">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://github.com/sweetytweety2406-wq" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="mailto:sweetytweety@gmail.com" class="btn btn-outline">
+          <i class="fa-solid fa-envelope"></i> Email Me
+        </a>
       </div>
     </div>
-  </section>
+  </header>
 
-  <section id="contact" class="section">
-    <h2>Contact</h2>
-    <div clss="contacts"> <span><i class="fa-solid fa-envelope"></i><a href="mailto:sweetytweety@gmail.com">send
-          email</a> | </span> <span><i class="fa-brands fa-linkedin"></i><a
-          href="www.linkedin.com/in/sweety-m-03212a328">linkedin</a></span> |
-      <span><i class="fa-brands fa-github"></i><a href="https://github.com/sweetytweety2406-wq">github</a> </span>
-    </div>
+  <main>
+    <section id="about">
+      <h2 class="section-title"><i class="fa-solid fa-user"></i> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am a dedicated prefinal-year student and aspiring developer who enjoys solving problems and learning new technologies. I believe in continuous improvement and love building projects that challenge me and help me grow.
+          </p>
+        </div>
+        <!-- Photo add pannumpodhu keela ulla div-a remove pannittu indha img line-a uncomment pannunga -->
+        <!-- <img src="sweety.jpeg" alt="Sweety M" class="profile-avatar" style="object-fit: cover;" /> -->
+        <div class="profile-avatar" aria-label="Sweety M Avatar">👩‍💻</div>
+      </div>
+    </section>
 
-  </section>
+    <section id="skills">
+      <h2 class="section-title"><i class="fa-solid fa-code"></i> Skills</h2>
+      <div class="skills-wrap">
+        <span class="skill-tag">HTML5</span>
+        <span class="skill-tag">CSS3</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">React.js</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">C</span>
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">MongoDB</span>
+        <span class="skill-tag">SQL / MySQL</span>
+      </div>
+    </section>
+
+    <section id="internship">
+      <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Internships</h2>
+      <div class="grid-2">
+        <div class="info-card">
+          <h3>React.js Frontend Developer Intern</h3>
+          <div class="meta">Zodak Technology</div>
+          <p>Building the complete React.js frontend for an online DSA coding practice platform featuring student and mentor dashboards, a split-screen Monaco Editor workspace, daily challenges, and leaderboards.</p>
+        </div>
+        <div class="info-card">
+          <h3>Web Development Intern</h3>
+          <div class="meta">8Queens</div>
+          <p>Learned and worked with HTML and CSS to build clean, responsive web pages.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2 class="section-title"><i class="fa-solid fa-certificate"></i> Certifications</h2>
+      <div class="grid-2">
+        <div class="info-card">
+          <h3>Infosys Springboard</h3>
+          <div class="meta">Frontend & Programming</div>
+          <ul>
+            <li>HTML5, CSS3 & Modern HTML/CSS/JS</li>
+            <li>JavaScript & Frontend Developer Certification</li>
+            <li>Networking & Web Technology</li>
+            <li>Java Fundamentals</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>NPTEL</h3>
+          <div class="meta">Core Computer Science</div>
+          <ul>
+            <li>Database Management System</li>
+            <li>Introduction to C</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title"><i class="fa-solid fa-laptop-code"></i> Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div>
+            <h3>TriIn</h3>
+            <p>A full-stack multi-mode social, study, and professional collaboration web app with StudyIn, WorkIn, and VibeIn modes, direct messaging, and friend/follower tracking.</p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+              <span>Vercel</span>
+            </div>
+          </div>
+          <a href="https://tri-in.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link">
+            Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+
+        <div class="project-card">
+          <div>
+            <h3>StreamFlix</h3>
+            <p>A movie-browsing web application with TMDB API integration, Context API state management, debounced search, custom hooks, and YouTube trailer modals.</p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>Vite</span>
+              <span>TMDB API</span>
+            </div>
+          </div>
+          <a href="https://github.com/sweetytweety2406-wq" target="_blank" rel="noopener noreferrer" class="project-link">
+            View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title"><i class="fa-solid fa-paper-plane"></i> Contact</h2>
+      <div class="contact-links">
+        <a href="mailto:sweetytweety@gmail.com" class="contact-pill">
+          <i class="fa-solid fa-envelope"></i> sweetytweety@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/sweety-m-03212a328" target="_blank" rel="noopener noreferrer" class="contact-pill">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://github.com/sweetytweety2406-wq" target="_blank" rel="noopener noreferrer" class="contact-pill">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <p>© 2025 Sweety. All rights reserved.</p>
+    <p>&copy; 2026 Sweety M. All rights reserved.</p>
   </footer>
 </body>
-
-</html>
 
 </html>
